@@ -7,14 +7,14 @@ export default function CarCard({ car, onPress }) {
   return (
     <View style={styles.wrapper}>
       <Image
-        source={{ uri: car.image }}
+        source={car.image}
         style={styles.image}
         resizeMode="contain"
       />
       <Text style={styles.name}>{car.name}</Text>
       <Text style={styles.price}>{brl(car.price)}</Text>
       <TouchableOpacity style={styles.button} onPress={onPress}>
-        <Text style={styles.buttonText}>Simular</Text>
+        <Text style={styles.buttonText}>Simular.</Text>
       </TouchableOpacity>
     </View>
   );

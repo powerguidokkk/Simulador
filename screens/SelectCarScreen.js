@@ -4,6 +4,8 @@ import CarCard from '../components/CarCard';
 import cars from '../constants/cars';
 
 export default function SelectCarScreen({ navigation }) {
+
+  console.log(cars)
   return (
     <View style={styles.container}>
       <FlatList

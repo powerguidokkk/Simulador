@@ -66,7 +66,7 @@ export default function SimulatorScreen({ route, navigation }) {
 
       <View style={{ height: 12 }} />
 
-      <Text style={styles.label}>Valor de Entrada (mín. 30% {car.price})</Text>
+      <Text style={styles.label}>Valor de Entrada (mín. 30%  de R$ {car.price} )</Text>
       <TextInput
         style={styles.input}
         keyboardType="numeric"
@@ -89,7 +89,7 @@ export default function SimulatorScreen({ route, navigation }) {
           selectedValue={installments}
           onValueChange={(v) => setInstallments(v)}
         >
-          {[5,6,7,8,9,10,11,12,60].map((n) => (
+          {[10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,26,28,30,35,40,45,50,60].map((n) => (
             <Picker.Item key={n} label={`${n} parcelas`} value={n} />
           ))}
         </Picker>
